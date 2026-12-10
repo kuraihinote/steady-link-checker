@@ -1,0 +1,5 @@
+# Paid add-on is distributed through Freemius, not this repo.
+steady-link-checker-pro/
+dist/
+svn/
+node_modules/

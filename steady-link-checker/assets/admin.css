@@ -1,0 +1,10 @@
+.steady-lc-status { font-size: 14px; }
+.steady-lc-badge { display: inline-block; padding: 2px 8px; border-radius: 10px; font-size: 12px; font-weight: 600; background: #f0f0f1; color: #50575e; }
+.steady-lc-broken { background: #fcf0f1; color: #8a2424; }
+.steady-lc-review { background: #fcf9e8; color: #6e5300; }
+.steady-lc-redirect { background: #f0f6fc; color: #0a4b78; }
+.steady-lc-ok { background: #edfaef; color: #00450c; }
+.steady-lc .column-url { width: 38%; word-break: break-all; }
+.steady-lc .column-status { width: 22%; }
+.steady-lc .column-last_checked { width: 12%; }
+.steady-lc-pro-box { max-width: 680px; margin-top: 24px; padding: 4px 20px 8px; background: #fff; border: 1px solid #c3c4c7; border-left: 4px solid #2271b1; }
